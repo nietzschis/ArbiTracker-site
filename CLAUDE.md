@@ -15,7 +15,7 @@ Static site for **https://arbitracker.app**, served by GitHub Pages from `main` 
 ## Rules
 - Plain HTML + CSS + our own JS, no build step, no frameworks, no outside scripts, fonts, embeds or analytics (the privacy policy promises no tracking; the user doesn't want ads).
 - Text is light: bangers first, details behind `<details>` "More". Nobody reads walls of text.
-- **The privacy policy must match the app.** Today: no INTERNET permission, no account, analytics or ads; data only on the device; Android Auto Backup is on (`allowBackup=true`). When the app changes any of that (ads, sync, accounts), update `privacy.html` and its date **before** that version ships.
+- **The privacy policy must match the app.** Today: no INTERNET permission (Play Billing and the in-app update check go through the Play Store app), no account, analytics or ads; data only on the device; Android Auto Backup is on (`allowBackup=true`). When the app changes any of that (ads, sync, accounts), update `privacy.html` and its date **before** that version ships.
 - Example wording on the site: examples in lower case and single quotes, mixing familiar and imaginative ones ('sleep', 'bird sightings').
 - Public repo: never commit keystores, app bundles or anything private.
 
